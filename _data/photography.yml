@@ -198,3 +198,25 @@
   sort_date: "2023-07"
   category: "Japan"
   alt: "Photograph made in Tokyo, Japan, July 2023"
+
+- image: /images/photography/originals/Beijing_202612_1.jpg
+  postcard: /images/photography/postcards/Beijing_202612_1_postcard.png
+  postcard_phrase: "Snow along the shore"
+  width: 6240
+  height: 4160
+  location: "Beijing, China"
+  date: "December 2026"
+  sort_date: "2026-12"
+  category: "China"
+  alt: "Snow-covered lakeside pavilion and a distant pagoda in Beijing"
+
+- image: /images/photography/originals/Beijing_202612_2.jpg
+  postcard: /images/photography/postcards/Beijing_202612_2_postcard.png
+  postcard_phrase: "Paws tucked in"
+  width: 6240
+  height: 4160
+  location: "Beijing, China"
+  date: "December 2026"
+  sort_date: "2026-12"
+  category: "China"
+  alt: "An orange and white cat resting on a snowy ledge in Beijing"

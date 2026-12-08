@@ -41,6 +41,8 @@ ASSETS = [
     ("Seville_202607_1", "Light between the arches", "SEVILLE", "2026.07", 985, 1340),
     ("Tokyo_202307_1", "A small journey begins", "TOKYO", "2023.07", 1020, 1340),
     ("Xian_202407_1", "Evening writes in light", "XI'AN", "2024.07", 950, 1290),
+    ("Beijing_202612_1", "Snow along the shore", "BEIJING", "2026.12", None, None),
+    ("Beijing_202612_2", "Paws tucked in", "BEIJING", "2026.12", None, None),
 ]
 
 def paper():

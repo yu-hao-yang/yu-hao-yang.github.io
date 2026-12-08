@@ -808,5 +808,95 @@
     "footer_size": 22,
     "footer_baseline": 1392,
     "footer_center": 543.0
+  },
+  {
+    "source": "Beijing_202612_1.jpg",
+    "output": "Beijing_202612_1_postcard.png",
+    "phrase": "Snow along the shore",
+    "footer": "BEIJING · 2026.12",
+    "canvas": [
+      1086,
+      1448
+    ],
+    "original_size": [
+      6240,
+      4160
+    ],
+    "photo_rectangle": [
+      0,
+      57,
+      1086,
+      724
+    ],
+    "illustration_rectangle": [
+      323,
+      1004,
+      440,
+      242
+    ],
+    "illustration_source_crop": [
+      164,
+      168,
+      971,
+      613
+    ],
+    "illustration_ink_bbox": [
+      2,
+      4,
+      802,
+      444
+    ],
+    "title_font": "Apple Chancery",
+    "title_size": 52,
+    "title_baseline": 890,
+    "footer_font": "American Typewriter",
+    "footer_size": 22,
+    "footer_baseline": 1392,
+    "footer_center": 543.0
+  },
+  {
+    "source": "Beijing_202612_2.jpg",
+    "output": "Beijing_202612_2_postcard.png",
+    "phrase": "Paws tucked in",
+    "footer": "BEIJING · 2026.12",
+    "canvas": [
+      1086,
+      1448
+    ],
+    "original_size": [
+      6240,
+      4160
+    ],
+    "photo_rectangle": [
+      0,
+      57,
+      1086,
+      724
+    ],
+    "illustration_rectangle": [
+      323,
+      999,
+      440,
+      253
+    ],
+    "illustration_source_crop": [
+      1250,
+      182,
+      1930,
+      574
+    ],
+    "illustration_ink_bbox": [
+      4,
+      3,
+      677,
+      390
+    ],
+    "title_font": "Apple Chancery",
+    "title_size": 52,
+    "title_baseline": 890,
+    "footer_font": "American Typewriter",
+    "footer_size": 22,
+    "footer_baseline": 1392,
+    "footer_center": 543.0
   }
 ]

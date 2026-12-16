@@ -43,6 +43,10 @@ redirect_from:
     <div class="indexed-section__content">
       <ul class="news-list">
         <li>
+          <p>I was awarded the title of Merit Student of Beijing (<span lang="zh-Hans">北京市三好学生</span>).</p>
+          <time datetime="2026-12">Dec 2026</time>
+        </li>
+        <li>
           <p>Our new preprint <a href="https://arxiv.org/abs/2611.34057">Design-Based Causal Inference for ROC Curves</a> is available on arXiv.</p>
           <time datetime="2026-11">Nov 2026</time>
         </li>
@@ -179,15 +183,46 @@ redirect_from:
     </header>
     <div class="indexed-section__content">
       <ul class="award-list">
-        <li><span>Outstanding Student Cadre of Tsinghua University</span><time>2019, 2025, 2026</time></li>
-        <li><span>Merit Student of Tsinghua University</span><time>2026</time></li>
-        <li><span>Outstanding Teaching Assistant of Tsinghua University</span><time>2025</time></li>
-        <li><span>Paper Award, National Academic Forum for Doctoral Students in Statistics</span><time>2025</time></li>
-        <li><span>Comprehensive Scholarship of Tsinghua University</span><time>2019, 2020, 2021, 2023, 2025, 2026</time></li>
-        <li><span>12·9 Counselor Scholarship of Tsinghua University</span><time>2025</time></li>
-        <li><span>Paper Award, Academic Symposium of the Beijing Biometrics Association</span><time>2025</time></li>
-        <li><span>Outstanding Graduate of Tsinghua University</span><time>2022</time></li>
-        <li><span>Chinese National Scholarship</span><time>2021</time></li>
+        <li>
+          <span>Merit Student of Beijing <span lang="zh-Hans">北京市三好学生</span></span>
+          <time>2026</time>
+        </li>
+        <li>
+          <span>Outstanding Student Cadre of Tsinghua University <span lang="zh-Hans">清华大学优秀学生干部</span></span>
+          <time>2019, 2025, 2026</time>
+        </li>
+        <li>
+          <span>Merit Student of Tsinghua University <span lang="zh-Hans">清华大学三好学生</span></span>
+          <time>2026</time>
+        </li>
+        <li>
+          <span>Outstanding Teaching Assistant of Tsinghua University <span lang="zh-Hans">清华大学优秀助教奖</span></span>
+          <time>2025</time>
+        </li>
+        <li>
+          <span>Paper Award, National Academic Forum for Doctoral Students in Statistics <span lang="zh-Hans">全国统计学博士研究生学术论坛优秀论文奖一等奖</span></span>
+          <time>2025</time>
+        </li>
+        <li>
+          <span>Comprehensive Scholarship of Tsinghua University <span lang="zh-Hans">清华大学综合优秀奖学金</span></span>
+          <time>2019, 2020, 2021, 2023, 2025, 2026</time>
+        </li>
+        <li>
+          <span>12·9 Counselor Scholarship of Tsinghua University <span lang="zh-Hans">清华大学“一二·九”辅导员奖</span></span>
+          <time>2025</time>
+        </li>
+        <li>
+          <span>Paper Award, Academic Symposium of the Beijing Biometrics Association <span lang="zh-Hans">北京生物医学统计与数据管理研究会青年优秀论文奖二等奖</span></span>
+          <time>2025</time>
+        </li>
+        <li>
+          <span>Outstanding Graduate of Tsinghua University <span lang="zh-Hans">清华大学优良毕业生</span></span>
+          <time>2022</time>
+        </li>
+        <li>
+          <span>Chinese National Scholarship <span lang="zh-Hans">国家奖学金</span></span>
+          <time>2021</time>
+        </li>
       </ul>
     </div>
   </section>

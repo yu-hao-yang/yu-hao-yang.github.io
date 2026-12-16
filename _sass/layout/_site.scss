@@ -495,6 +495,13 @@ button:focus-visible {
   border-top: 0;
 }
 
+.award-list [lang="zh-Hans"] {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--site-muted);
+  font-size: 0.7rem;
+}
+
 .award-list time {
   text-align: right;
 }
@@ -777,7 +784,12 @@ button:focus-visible {
   }
 
   .award-list li {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .award-list time {
+    text-align: left;
   }
 
   .page__footer-inner {

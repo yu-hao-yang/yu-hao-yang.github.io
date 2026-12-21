@@ -379,6 +379,13 @@ button:focus-visible {
   display: grid;
 }
 
+.authorship-note {
+  margin: 0.8rem 0 0;
+  color: var(--site-muted);
+  font-size: 0.76rem;
+  line-height: 1.7;
+}
+
 .home-research-groups {
   display: grid;
   gap: clamp(3rem, 5vw, 4.5rem);

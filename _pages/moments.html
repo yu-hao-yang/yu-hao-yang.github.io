@@ -40,13 +40,7 @@ excerpt: Photographs by Haoyang Yu.
             {% endfor %}
           </div>
           <div class="moment-location">{{ place | escape }}</div>
-          <div class="moment-meta">
-            <time datetime="{{ month }}">{{ date_parts[0] }}年{{ date_parts[1] | plus: 0 }}月</time>
-            <details>
-              <summary aria-label="更多操作"></summary>
-              <a href="#{{ post_id | escape }}">查看动态链接</a>
-            </details>
-          </div>
+          <time datetime="{{ month }}" class="moment-meta">{{ date_parts[0] }}年{{ date_parts[1] | plus: 0 }}月</time>
         </div>
       </article>
     {% endfor %}
@@ -87,11 +81,5 @@ excerpt: Photographs by Haoyang Yu.
       if (event.target !== toggle) viewer.close();
     });
     viewer.addEventListener('close', () => image.removeAttribute('src'));
-
-    document.addEventListener('click', event => {
-      document.querySelectorAll('.moment details[open]').forEach(menu => {
-        if (!menu.querySelector('summary').contains(event.target)) menu.open = false;
-      });
-    });
   })();
 </script>

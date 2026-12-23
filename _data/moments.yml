@@ -1,0 +1,31 @@
+name: 百香果绵绵冰
+signature: 正在对生活进行低精度拟合
+cover: /images/moments/cover.jpg
+avatar: /images/moments/avatar.webp
+
+# The feed uses the dates and images from photography.yml.
+# Locations without a translation keep their original name.
+locations:
+  "Beijing, China": 北京
+  "Barcelona, Spain": 西班牙 · 巴塞罗那
+  "Guiyang, China": 贵阳
+  "Jeju, South Korea": 韩国 · 济州岛
+  "Lisbon, Portugal": 葡萄牙 · 里斯本
+  "Madrid, Spain": 西班牙 · 马德里
+  "Seville, Spain": 西班牙 · 塞维利亚
+  "Hangzhou, China": 杭州
+  "Sanya, China": 三亚
+  "Baoji, China": 宝鸡
+  "Xi'an, China": 西安
+  "Fukushima, Japan": 日本 · 福岛
+  "Kyoto, Japan": 日本 · 京都
+  "Kamakura, Japan": 日本 · 镰仓
+  "Tokyo, Japan": 日本 · 东京
+
+# Smaller copies for the first two posts. Full-size images open on click.
+thumbnails:
+  Beijing_202612_1.jpg: /images/moments/cover.jpg
+  Beijing_202612_2.jpg: /images/moments/cat.jpg
+  Barcelona_202608_1.jpg: /images/moments/barcelona-1.jpg
+  Barcelona_202608_2.jpg: /images/moments/barcelona-2.jpg
+  Barcelona_202608_3.jpg: /images/moments/barcelona-3.jpg

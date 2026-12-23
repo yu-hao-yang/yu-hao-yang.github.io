@@ -1,0 +1,97 @@
+---
+layout: default
+title: Moments
+permalink: /moments/
+excerpt: Photographs by Haoyang Yu.
+---
+{% include base_path %}
+{% assign profile = site.data.moments %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/moments.css?v={{ site.time | date: '%s' }}">
+<main class="moments" lang="zh-Hans" aria-label="朋友圈">
+  <header>
+    <div class="moments-cover">
+      <img src="{{ base_path }}{{ profile.cover }}" alt="北京雪后的湖畔" fetchpriority="high">
+      <h1>{{ profile.name | escape }}<span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span></h1>
+    </div>
+    <p class="moments-signature">{{ profile.signature | escape }}</p>
+  </header>
+  {% assign months = site.data.photography | map: 'sort_date' | uniq | sort | reverse %}
+  {% for month in months %}
+    {% assign date_parts = month | split: '-' %}
+    {% assign monthly = site.data.photography | where: 'sort_date', month %}
+    {% assign locations = monthly | map: 'location' | uniq %}
+    {% for location in locations %}
+      {% assign photos = monthly | where: 'location', location %}
+      {% assign place = profile.locations[location] | default: location %}
+      {% assign post_id = photos.first.image | split: '/' | last | split: '.' | first %}
+      <article class="moment" id="{{ post_id | escape }}">
+        <span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span>
+        <div>
+          <h2>{{ profile.name | escape }}</h2>
+          <div class="moment-photos" data-count="{{ photos.size }}">
+            {% for photo in photos %}
+              {% assign filename = photo.image | split: '/' | last %}
+              {% assign thumbnail = profile.thumbnails[filename] | default: photo.image %}
+              <a href="{{ base_path }}{{ photo.image }}" data-postcard="{{ base_path }}{{ photo.postcard }}"
+                 aria-label="放大查看{{ place | escape }}的第{{ forloop.index }}张照片">
+                <img src="{{ base_path }}{{ thumbnail }}" alt="{{ photo.alt | escape }}" lang="en"
+                     width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+              </a>
+            {% endfor %}
+          </div>
+          <div class="moment-location">{{ place | escape }}</div>
+          <div class="moment-meta">
+            <time datetime="{{ month }}">{{ date_parts[0] }}年{{ date_parts[1] | plus: 0 }}月</time>
+            <details>
+              <summary aria-label="更多操作"></summary>
+              <a href="#{{ post_id | escape }}">查看动态链接</a>
+            </details>
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  {% endfor %}
+  <div class="moments-end" aria-hidden="true"></div>
+</main>
+<dialog class="moments-viewer" aria-label="查看照片" lang="zh-Hans">
+  <button type="button" class="moments-close" aria-label="关闭">×</button>
+  <img alt="">
+  <button type="button" class="moments-style">查看明信片</button>
+</dialog>
+<script>
+  (() => {
+    const viewer = document.querySelector('.moments-viewer');
+    const image = viewer.querySelector('img');
+    const toggle = viewer.querySelector('.moments-style');
+    let current;
+    let postcard;
+
+    function showImage(asPostcard) {
+      postcard = asPostcard;
+      image.src = postcard ? current.dataset.postcard : current.href;
+      image.alt = current.querySelector('img').alt;
+      toggle.textContent = postcard ? '查看原图' : '查看明信片';
+    }
+
+    document.querySelectorAll('.moment-photos a').forEach(link => {
+      link.addEventListener('click', event => {
+        if (!viewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey) return;
+        event.preventDefault();
+        current = link;
+        showImage(false);
+        viewer.showModal();
+      });
+    });
+    toggle.addEventListener('click', () => showImage(!postcard));
+    viewer.addEventListener('click', event => {
+      if (event.target !== toggle) viewer.close();
+    });
+    viewer.addEventListener('close', () => image.removeAttribute('src'));
+
+    document.addEventListener('click', event => {
+      document.querySelectorAll('.moment details[open]').forEach(menu => {
+        if (!menu.querySelector('summary').contains(event.target)) menu.open = false;
+      });
+    });
+  })();
+</script>

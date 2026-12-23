@@ -1,0 +1,205 @@
+.moments {
+  --moments-blue: #526b91;
+  --inset: clamp(16px, 4vw, 34px);
+  width: min(100%, 680px);
+  margin: 28px auto 56px;
+  background: #fff;
+  color: #202124;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.moments-cover {
+  position: relative;
+  height: clamp(248px, 62vw, 322px);
+}
+
+.moments-cover > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 68%;
+}
+
+.moments-cover::after {
+  content: "";
+  position: absolute;
+  inset: 52% 0 0;
+  background: linear-gradient(transparent, rgba(10, 31, 52, .42));
+}
+
+.moments-cover h1 {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  z-index: 1;
+  right: var(--inset);
+  bottom: -22px;
+  margin: 0;
+  gap: 16px;
+  color: white;
+  font-weight: 600;
+  font-family: inherit;
+  font-size: 21px;
+  text-shadow: 0 1px 4px #263f56;
+}
+
+.moments-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.moments-cover .moments-avatar {
+  height: 82px;
+  width: 82px;
+  border-radius: 10px;
+}
+
+.moments-signature {
+  margin: 0;
+  padding: 36px var(--inset) 13px;
+  color: #757b82;
+  text-align: right;
+  font-size: 14px;
+}
+
+.moment {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 21px var(--inset) 16px;
+  scroll-margin-top: 80px;
+  overflow-wrap: anywhere;
+}
+
+.moment + .moment { border-top: 1px solid #ebedef; }
+.moment h2 {
+  margin: -2px 0 2px;
+  color: var(--moments-blue);
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.moment-photos {
+  display: grid;
+  width: min(100%, 390px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  margin: 9px 0;
+}
+
+.moment-photos a { display: block; cursor: zoom-in; }
+.moment-photos img {
+  height: auto;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.moment-photos[data-count="1"] { display: block; width: min(80%, 310px); }
+.moment-photos[data-count="1"] img { aspect-ratio: auto; }
+.moment-photos:is([data-count="2"], [data-count="4"]) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(67%, 260px);
+}
+
+.moment-location { color: var(--moments-blue); font-size: 14px; }
+.moment-meta {
+  color: #727981;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.moment-meta details { position: relative; }
+.moment-meta summary {
+  display: grid;
+  place-content: center;
+  width: 32px;
+  height: 22px;
+  border-radius: 4px;
+  background: #f2f4f7;
+  list-style: none;
+  cursor: pointer;
+}
+.moment-meta summary::-webkit-details-marker { display: none; }
+.moment-meta summary::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  box-shadow: -4px 0 var(--moments-blue), 4px 0 var(--moments-blue);
+}
+.moment-meta details a {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 8px);
+  transform: translateY(-50%);
+  background: #3c4146;
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+.moments-end {
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: radial-gradient(circle, #ccd3db 2px, transparent 2.5px) center no-repeat;
+}
+.moments-end::before, .moments-end::after {
+  content: "";
+  width: 36px;
+  margin: 0 4px;
+  border-top: 1px solid #dbe0e7;
+}
+
+.moments-viewer { padding: 0; border: 0; background: none; cursor: zoom-out; }
+.moments-viewer::backdrop { background: rgba(7, 11, 16, .95); }
+.moments-viewer img { display: block; max-height: 78vh; max-width: 94vw; }
+.moments-viewer .moments-close {
+  position: fixed;
+  top: 10px;
+  right: 12px;
+  color: white;
+  border: none;
+  background: none;
+  width: 44px;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+@media (max-width: 680px) {
+  .moments { margin: 0 auto; flex: 1; }
+  .moments-cover .moments-avatar { width: 74px; height: 74px; }
+  .moments-cover h1 { font-size: 19px; gap: 12px; bottom: -18px; }
+  .moments-signature { font-size: 13px; padding-top: 31px; }
+  .moment { padding-top: 17px; gap: 10px; }
+  .moment > .moments-avatar { width: 40px; height: 40px; }
+}
+
+.moments-avatar img {
+  display: block;
+  width: 100%;
+}
+
+.moments-style {
+  display: block;
+  margin: 14px auto 0;
+  padding: 7px 15px;
+  background: #29323b;
+  color: white;
+  border: 1px solid #596470;
+  border-radius: 18px;
+  cursor: pointer;
+  font-size: 14px;
+}

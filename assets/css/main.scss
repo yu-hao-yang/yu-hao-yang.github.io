@@ -35,3 +35,14 @@
     "layout/sidebar",
     "layout/site"
 ;
+
+@media (max-width: 480px) {
+  .site-nav__brand { font-size: 0.93rem; }
+  .site-nav__links { gap: 0.7rem; }
+  .site-nav__links a { letter-spacing: 0.04em; }
+}
+
+@media (max-width: 375px) {
+  .site-nav { flex-direction: column; justify-content: center; }
+  .site-nav__links { gap: 1.4rem; }
+}

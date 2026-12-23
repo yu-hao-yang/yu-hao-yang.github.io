@@ -53,18 +53,14 @@ excerpt: Photographs and music shared by Haoyang Yu.
         <span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span>
         <div>
           <h2>{{ profile.name | escape }}</h2>
-          <a class="moment-song" href="{{ song.url | escape }}" target="_blank" rel="noopener noreferrer"
-             aria-label="在{{ song.platform | escape }}收听{{ song.artist | escape }}的《{{ song.title | escape }}》（新窗口）">
-            <span class="moment-song__cover">
-              <img src="{{ base_path }}{{ song.cover }}" width="64" height="64" alt="" loading="lazy">
-              <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32">
-                <circle cx="16" cy="16" r="15" fill="#000" fill-opacity=".38" stroke="white" stroke-width="1.5"/>
-                <path d="M13 9.5 23 16 13 22.5Z" fill="white"/>
-              </svg>
-            </span>
-            <span>{{ song.title | escape }}<span class="moment-song__artist">{{ song.artist | escape }}</span></span>
-          </a>
-          <div class="moment-meta"><time datetime="{{ month }}">{{ month_label }}</time> · {{ song.platform | escape }}</div>
+          <iframe class="moment-song" src="{{ song.player | escape }}"
+                  title="{{ song.platform | escape }}播放器：{{ song.artist | escape }}《{{ song.title | escape }}》"
+                  width="390" height="66" loading="lazy" allow="autoplay; encrypted-media"></iframe>
+          <div class="moment-meta">
+            <time datetime="{{ month }}">{{ month_label }}</time> ·
+            <a href="{{ song.url | escape }}" target="_blank" rel="noopener noreferrer"
+               aria-label="在{{ song.platform | escape }}打开{{ song.artist | escape }}的《{{ song.title | escape }}》（新窗口）">在{{ song.platform | escape }}打开 ↗</a>
+          </div>
         </div>
       </article>
     {% endfor %}

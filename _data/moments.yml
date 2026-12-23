@@ -20,6 +20,14 @@ songs:
     url: "https://i.y.qq.com/v8/playsong.html?songid=574462090"
     platform: QQ音乐
 
+  - id: guoshi
+    sort_date: "2026-09"
+    title: 果实
+    artist: 陈粒
+    player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=584968879&songtype=0"
+    url: "https://i.y.qq.com/v8/playsong.html?songid=584968879"
+    platform: QQ音乐
+
 # Locations without a translation keep their original name.
 locations:
   "Beijing, China": 北京

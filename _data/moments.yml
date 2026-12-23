@@ -3,6 +3,13 @@ signature: 正在对生活进行低精度拟合
 cover: /images/moments/cover.jpg
 avatar: /images/moments/avatar.webp
 
+closing_song:
+  title: 一二三
+  artist: 田馥甄
+  cover: /images/moments/hebe-123.jpg
+  url: "https://i.y.qq.com/v8/playsong.html?songid=574462090"
+  platform: QQ音乐
+
 # The feed uses the dates and images from photography.yml.
 # Locations without a translation keep their original name.
 locations:

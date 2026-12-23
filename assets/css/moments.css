@@ -115,6 +115,36 @@
   margin-top: 3px;
 }
 
+.moment-song {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(100%, 390px);
+  margin: 9px 0;
+  padding: 6px;
+  border-radius: 4px;
+  background: #f4f5f6;
+  color: inherit;
+  text-decoration: none;
+}
+.moment-song:hover, .moment-song:focus-visible {
+  background: #eaedf0;
+  color: inherit;
+  text-decoration: none;
+}
+.moment-song__cover {
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.moment-song__cover > * { grid-area: 1 / 1; }
+.moment-song__artist {
+  display: block;
+  margin-top: 3px;
+  color: #626870;
+  font-size: 14px;
+}
+
 .moments-end {
   height: 66px;
   display: flex;

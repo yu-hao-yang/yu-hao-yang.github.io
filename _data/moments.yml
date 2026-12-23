@@ -4,8 +4,16 @@ cover: /images/moments/cover.jpg
 avatar: /images/moments/avatar.webp
 
 songs:
-  - id: music
+  - id: drop-dead
     sort_date: "2026-11"
+    title: drop dead
+    artist: Olivia Rodrigo
+    player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=657627382&songtype=0"
+    url: "https://i.y.qq.com/v8/playsong.html?songid=657627382"
+    platform: QQ音乐
+
+  - id: music
+    sort_date: "2026-10"
     title: 一二三
     artist: 田馥甄
     player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=574462090&songtype=0"

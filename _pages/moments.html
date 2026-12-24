@@ -2,7 +2,7 @@
 layout: default
 title: Moments
 permalink: /moments/
-excerpt: Photographs and music shared by Haoyang Yu.
+excerpt: Photographs, films and music shared by Haoyang Yu.
 ---
 {% include base_path %}
 {% assign profile = site.data.moments %}
@@ -17,10 +17,32 @@ excerpt: Photographs and music shared by Haoyang Yu.
   </header>
   {% assign photo_months = site.data.photography | map: 'sort_date' %}
   {% assign song_months = profile.songs | map: 'sort_date' %}
-  {% assign months = photo_months | concat: song_months | uniq | sort | reverse %}
+  {% assign movie_months = profile.movies | map: 'sort_date' %}
+  {% assign months = photo_months | concat: song_months | concat: movie_months | uniq | sort | reverse %}
   {% for month in months %}
     {% assign date_parts = month | split: '-' %}
     {% capture month_label %}{{ date_parts[0] }}年{{ date_parts[1] | plus: 0 }}月{% endcapture %}
+    {% assign movies = profile.movies | where: 'sort_date', month %}
+    {% for movie in movies %}
+      <article class="moment" id="{{ movie.id | escape }}">
+        <span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span>
+        <div>
+          <h2>{{ profile.name | escape }}</h2>
+          <a class="moment-movie" href="{{ movie.url | escape }}" target="_blank" rel="noopener noreferrer"
+             aria-label="在豆瓣打开《{{ movie.title | escape }}》（{{ movie.year }}，新窗口）">
+            <span class="moment-movie__card">
+              <img src="{{ base_path }}{{ movie.poster }}" width="68" height="97" alt="">
+              <span>
+                <strong>{{ movie.title | escape }}</strong>
+                <span>{{ movie.original_title | escape }}</span>
+                <span>{{ movie.year }} · {{ movie.country | escape }}</span>
+              </span>
+            </span>
+            <span class="moment-meta"><time datetime="{{ month }}">{{ month_label }}</time> · <span>在豆瓣打开 ↗</span></span>
+          </a>
+        </div>
+      </article>
+    {% endfor %}
     {% assign monthly = site.data.photography | where: 'sort_date', month %}
     {% assign locations = monthly | map: 'location' | uniq %}
     {% for location in locations %}

@@ -3,6 +3,16 @@ signature: 正在对生活进行低精度拟合
 cover: /images/moments/cover.jpg
 avatar: /images/moments/avatar.webp
 
+movies:
+  - id: contratiempo
+    sort_date: "2026-12"
+    title: 看不见的客人
+    original_title: Contratiempo
+    year: 2016
+    country: 西班牙
+    poster: /images/moments/contratiempo.jpg
+    url: "https://movie.douban.com/subject/26580232/"
+
 songs:
   - id: drop-dead
     sort_date: "2026-11"

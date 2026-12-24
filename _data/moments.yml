@@ -13,6 +13,15 @@ movies:
     poster: /images/moments/contratiempo.jpg
     url: "https://movie.douban.com/subject/26580232/"
 
+  - id: while-you-were-sleeping
+    sort_date: "2026-12"
+    title: 二见钟情
+    original_title: While You Were Sleeping
+    year: 1995
+    country: 美国
+    poster: /images/moments/while-you-were-sleeping.jpg
+    url: "https://movie.douban.com/subject/1295899/"
+
 songs:
   - id: drop-dead
     sort_date: "2026-11"

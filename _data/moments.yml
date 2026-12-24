@@ -24,7 +24,7 @@ movies:
 
 songs:
   - id: drop-dead
-    sort_date: "2026-11"
+    sort_date: "2026-12"
     title: drop dead
     artist: Olivia Rodrigo
     player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=657627382&songtype=0"
@@ -32,7 +32,7 @@ songs:
     platform: QQ音乐
 
   - id: music
-    sort_date: "2026-10"
+    sort_date: "2026-12"
     title: 一二三
     artist: 田馥甄
     player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=574462090&songtype=0"
@@ -40,7 +40,7 @@ songs:
     platform: QQ音乐
 
   - id: guoshi
-    sort_date: "2026-09"
+    sort_date: "2026-12"
     title: 果实
     artist: 陈粒
     player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=584968879&songtype=0"

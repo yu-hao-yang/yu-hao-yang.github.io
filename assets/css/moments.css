@@ -124,14 +124,14 @@
   border-radius: 4px;
   background: #f9fafb;
 }
-.moment-meta a, .moment-movie .moment-meta > span { color: var(--moments-blue); }
+.moment-meta a, .moment-douban .moment-meta > span { color: var(--moments-blue); }
 
-.moment-movie, .moment-movie:hover {
+.moment-douban, .moment-douban:hover {
   display: block;
   width: min(100%, 390px);
   text-decoration: none;
 }
-.moment-movie__card {
+.moment-douban__card {
   display: flex;
   align-items: center;
   gap: 14px;
@@ -142,11 +142,11 @@
   color: #626d78;
   font-size: 13px;
 }
-.moment-movie__card img { flex: none; width: 68px; height: auto; }
-.moment-movie__card > span { display: grid; gap: 3px; padding: 8px 10px 8px 0; }
-.moment-movie__card strong { font-size: 16px; font-weight: 600; color: #202124; }
-.moment-movie .moment-meta > span { text-decoration: underline; }
-.moment-movie:is(:hover, :focus-visible) .moment-movie__card { background: #eaf0f5; }
+.moment-douban__card img { flex: none; width: 68px; height: auto; }
+.moment-douban__card > span { display: grid; gap: 3px; padding: 8px 10px 8px 0; }
+.moment-douban__card strong { font-size: 16px; font-weight: 600; color: #202124; }
+.moment-douban .moment-meta > span { text-decoration: underline; }
+.moment-douban:is(:hover, :focus-visible) .moment-douban__card { background: #eaf0f5; }
 
 .moments-end {
   height: 66px;

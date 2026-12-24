@@ -2,7 +2,7 @@
 layout: default
 title: Moments
 permalink: /moments/
-excerpt: Photographs, films and music shared by Haoyang Yu.
+excerpt: Photographs, films, books and music shared by Haoyang Yu.
 ---
 {% include base_path %}
 {% assign profile = site.data.moments %}
@@ -17,25 +17,25 @@ excerpt: Photographs, films and music shared by Haoyang Yu.
   </header>
   {% assign photo_months = site.data.photography | map: 'sort_date' %}
   {% assign song_months = profile.songs | map: 'sort_date' %}
-  {% assign movie_months = profile.movies | map: 'sort_date' %}
-  {% assign months = photo_months | concat: song_months | concat: movie_months | uniq | sort | reverse %}
+  {% assign douban_months = profile.douban | map: 'sort_date' %}
+  {% assign months = photo_months | concat: song_months | concat: douban_months | uniq | sort | reverse %}
   {% for month in months %}
     {% assign date_parts = month | split: '-' %}
     {% capture month_label %}{{ date_parts[0] }}年{{ date_parts[1] | plus: 0 }}月{% endcapture %}
-    {% assign movies = profile.movies | where: 'sort_date', month %}
-    {% for movie in movies %}
-      <article class="moment" id="{{ movie.id | escape }}">
+    {% assign works = profile.douban | where: 'sort_date', month %}
+    {% for work in works %}
+      <article class="moment" id="{{ work.id | escape }}">
         <span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span>
         <div>
           <h2>{{ profile.name | escape }}</h2>
-          <a class="moment-movie" href="{{ movie.url | escape }}" target="_blank" rel="noopener noreferrer"
-             aria-label="在豆瓣打开《{{ movie.title | escape }}》（{{ movie.year }}，新窗口）">
-            <span class="moment-movie__card">
-              <img src="{{ base_path }}{{ movie.poster }}" width="68" height="97" alt="">
+          <a class="moment-douban" href="{{ work.url | escape }}" target="_blank" rel="noopener noreferrer"
+             aria-label="在豆瓣打开《{{ work.title | escape }}》（{{ work.year }}，新窗口）">
+            <span class="moment-douban__card">
+              <img src="{{ base_path }}{{ work.cover }}" width="68" height="97" alt="">
               <span>
-                <strong>{{ movie.title | escape }}</strong>
-                <span>{{ movie.original_title | escape }}</span>
-                <span>{{ movie.year }} · {{ movie.country | escape }}</span>
+                <strong>{{ work.title | escape }}</strong>
+                <span>{{ work.original_title | default: work.author | escape }}</span>
+                <span>{{ work.year }} · {{ work.country | default: work.publisher | escape }}</span>
               </span>
             </span>
             <span class="moment-meta"><time datetime="{{ month }}">{{ month_label }}</time> · <span>在豆瓣打开 ↗</span></span>

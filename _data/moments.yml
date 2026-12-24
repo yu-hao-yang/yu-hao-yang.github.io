@@ -3,14 +3,14 @@ signature: 正在对生活进行低精度拟合
 cover: /images/moments/cover.jpg
 avatar: /images/moments/avatar.webp
 
-movies:
+douban:
   - id: contratiempo
     sort_date: "2026-12"
     title: 看不见的客人
     original_title: Contratiempo
     year: 2016
     country: 西班牙
-    poster: /images/moments/contratiempo.jpg
+    cover: /images/moments/contratiempo.jpg
     url: "https://movie.douban.com/subject/26580232/"
 
   - id: while-you-were-sleeping
@@ -19,8 +19,17 @@ movies:
     original_title: While You Were Sleeping
     year: 1995
     country: 美国
-    poster: /images/moments/while-you-were-sleeping.jpg
+    cover: /images/moments/while-you-were-sleeping.jpg
     url: "https://movie.douban.com/subject/1295899/"
+
+  - id: how-is-your-summer
+    sort_date: "2026-12"
+    title: 你的夏天还好吗？
+    author: 金爱烂
+    year: 2017
+    publisher: 人民文学出版社
+    cover: /images/moments/how-is-your-summer.jpg
+    url: "https://book.douban.com/subject/26953294/"
 
 songs:
   - id: drop-dead

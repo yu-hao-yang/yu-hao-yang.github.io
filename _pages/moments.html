@@ -22,6 +22,10 @@ excerpt: Photographs, films, books and music shared by Haoyang Yu.
   {% for month in months %}
     {% assign date_parts = month | split: '-' %}
     {% capture month_label %}{{ date_parts[0] }}年{{ date_parts[1] | plus: 0 }}月{% endcapture %}
+    {% assign songs = profile.songs | where: 'sort_date', month %}
+    {% for song in songs %}
+      {% if song.before_works %}{% include moment-song.html %}{% endif %}
+    {% endfor %}
     {% assign works = profile.douban | where: 'sort_date', month %}
     {% for work in works %}
       <article class="moment" id="{{ work.id | escape }}">
@@ -69,22 +73,8 @@ excerpt: Photographs, films, books and music shared by Haoyang Yu.
         </div>
       </article>
     {% endfor %}
-    {% assign songs = profile.songs | where: 'sort_date', month %}
     {% for song in songs %}
-      <article class="moment" id="{{ song.id | escape }}">
-        <span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span>
-        <div>
-          <h2>{{ profile.name | escape }}</h2>
-          <iframe class="moment-song" src="{{ song.player | escape }}"
-                  title="{{ song.platform | escape }}播放器：{{ song.artist | escape }}《{{ song.title | escape }}》"
-                  width="390" height="66" loading="lazy" allow="autoplay; encrypted-media"></iframe>
-          <div class="moment-meta">
-            <time datetime="{{ month }}">{{ month_label }}</time> ·
-            <a href="{{ song.url | escape }}" target="_blank" rel="noopener noreferrer"
-               aria-label="在{{ song.platform | escape }}打开{{ song.artist | escape }}的《{{ song.title | escape }}》（新窗口）">在{{ song.platform | escape }}打开 ↗</a>
-          </div>
-        </div>
-      </article>
+      {% unless song.before_works %}{% include moment-song.html %}{% endunless %}
     {% endfor %}
   {% endfor %}
   <div class="moments-end" aria-hidden="true"></div>

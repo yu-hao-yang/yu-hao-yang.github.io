@@ -41,6 +41,24 @@ douban:
     url: "https://book.douban.com/subject/26953294/"
 
 songs:
+  - id: tired-of-california
+    sort_date: "2026-12"
+    before_works: true
+    title: tired of california
+    artist: Nessa Barrett
+    player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=377850880&songtype=0"
+    url: "https://i.y.qq.com/v8/playsong.html?songid=377850880"
+    platform: QQ音乐
+
+  - id: lost-and-found
+    sort_date: "2026-12"
+    before_works: true
+    title: 失物招领
+    artist: 蔡健雅
+    player: "https://i.y.qq.com/n2/m/outchain/player/index.html?songid=338095127&songtype=0"
+    url: "https://i.y.qq.com/v8/playsong.html?songid=338095127"
+    platform: QQ音乐
+
   - id: drop-dead
     sort_date: "2026-12"
     title: drop dead

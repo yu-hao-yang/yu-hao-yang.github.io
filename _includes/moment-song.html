@@ -1,0 +1,14 @@
+<article class="moment" id="{{ song.id | escape }}">
+  <span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span>
+  <div>
+    <h2>{{ profile.name | escape }}</h2>
+    <iframe class="moment-song" src="{{ song.player | escape }}"
+            title="{{ song.platform | escape }}播放器：{{ song.artist | escape }}《{{ song.title | escape }}》"
+            width="390" height="66" loading="lazy" allow="autoplay; encrypted-media"></iframe>
+    <div class="moment-meta">
+      <time datetime="{{ month }}">{{ month_label }}</time> ·
+      <a href="{{ song.url | escape }}" target="_blank" rel="noopener noreferrer"
+         aria-label="在{{ song.platform | escape }}打开{{ song.artist | escape }}的《{{ song.title | escape }}》（新窗口）">在{{ song.platform | escape }}打开 ↗</a>
+    </div>
+  </div>
+</article>

@@ -4,6 +4,16 @@ cover: /images/moments/cover.jpg
 avatar: /images/moments/avatar.webp
 
 douban:
+  - id: fjord
+    sort_date: "2026-12"
+    before_songs: true
+    title: 峡湾
+    original_title: Fjord
+    year: 2026
+    country: 罗马尼亚等
+    cover: /images/moments/fjord.jpg
+    url: "https://movie.douban.com/subject/37168181/"
+
   - id: en-nombre-de-otro
     sort_date: "2026-12"
     title: 以他人之名

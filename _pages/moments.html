@@ -23,11 +23,17 @@ excerpt: Photographs, films, books and music shared by Haoyang Yu.
     {% assign date_parts = month | split: '-' %}
     {% capture month_label %}{{ date_parts[0] }}年{{ date_parts[1] | plus: 0 }}月{% endcapture %}
     {% assign songs = profile.songs | where: 'sort_date', month %}
-    {% for song in songs %}
-      {% if song.before_works %}{% include moment-song.html %}{% endif %}
-    {% endfor %}
     {% assign works = profile.douban | where: 'sort_date', month %}
-    {% for work in works %}
+    {% assign first_works = works | where: 'before_songs', true %}
+    {% assign first_songs = songs | where: 'before_works', true %}
+    {% assign other_works = works | where_exp: 'work', 'work.before_songs != true' %}
+    {% assign entries = first_works | concat: first_songs | concat: other_works %}
+    {% for work in entries %}
+      {% if work.player %}
+        {% assign song = work %}
+        {% include moment-song.html %}
+        {% continue %}
+      {% endif %}
       <article class="moment" id="{{ work.id | escape }}">
         <span class="moments-avatar"><img src="{{ base_path }}{{ profile.avatar }}" alt=""></span>
         <div>
